@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   # Keep this in sync with bindings/python/pyproject.toml.
-  version: "0.1.2"
+  version: "0.2.0"
 
 package:
   name: vst-audio
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://github.com/115dkk/vst-audio/archive/refs/tags/python-v${{ version }}.tar.gz
-  sha256: 7f6977404cb0a68a73ace108a0d78623739695b7cecb1032fd31af242528c59d
+  sha256: 9b47f99c8a5d248b8b284207c6d929bc8cd2c8f334dff778a5bfd9ea8be8acfe
 
 build:
-  number: 1
+  number: 0
   skip:
     # The worker exists for these four targets only.
     - host_platform not in ["linux-64", "osx-64", "osx-arm64", "win-64"]
